@@ -157,3 +157,25 @@ footer {
 .kart p {
   margin: 0 0 .4rem;
 }
+/* Adım 6: süzgeç ve arama alanı */
+.araclar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid var(--cizgi);
+  border-radius: 1rem;
+}
+
+.araclar div {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+}
+
+#durum {
+  color: var(--ana);
+  font-weight: 600;
+}
