@@ -7,6 +7,7 @@
     <!-- Adım 3: stil dosyası (göreli yol) -->
   <link rel="stylesheet" href="stil.css">
   <script src="form.js" defer></script>
+    <script src="app.js" defer></script>
 </head>
 <body>
 
@@ -24,14 +25,7 @@
     <section id="ilanlar-bolumu">
       <h2>İlanlar</h2>
       <p id="durum" role="status"></p>
-            <ul id="ilanlar">
-        <li class="kart">Örnek kart 1</li>
-        <li class="kart">Örnek kart 2</li>
-        <li class="kart">Örnek kart 3</li>
-        <li class="kart">Örnek kart 4</li>
-        <li class="kart">Örnek kart 5</li>
-        <li class="kart">Örnek kart 6</li>
-      </ul>
+            <ul id="ilanlar"></ul>
     </section>
 
     <!-- İkinci section: başvuru formu -->
@@ -40,7 +34,6 @@
 
       <form id="basvuru">
 
-       
         <div>
           <label for="ad-soyad">Ad soyad</label>
           <input id="ad-soyad" name="ad-soyad" type="text" required>

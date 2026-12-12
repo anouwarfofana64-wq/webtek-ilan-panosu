@@ -148,3 +148,12 @@ footer {
   border-top: 5px solid var(--ana);
   border-radius: 1rem;
 }
+/* Kart içindeki metinler */
+.kart h3 {
+  margin: 0 0 .5rem;
+  color: var(--ana);
+}
+
+.kart p {
+  margin: 0 0 .4rem;
+}
