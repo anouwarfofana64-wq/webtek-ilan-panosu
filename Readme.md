@@ -2,6 +2,7 @@
 
 **Ad soyad:** Zaid Anouwar Fofana
 **Site adresi:** https://anouwarfofana64-wq.github.io/webtek-ilan-panosu/
+**Repo adresi:** https://github.com/anouwarfofana64-wq/webtek-ilan-panosu
 
 ISE-201 Web Teknolojileri dönem ödevi. Yalnızca HTML, CSS ve JavaScript kullandım; sunucu tarafı yok.
 
